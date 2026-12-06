@@ -1047,5 +1047,18 @@
   },
   "ImportThemeSuccessDesc": {
     "CustomXamlSaveError": "Failed to save custom theme file:\n{0}"
+  },
+  "GamepadKeyboard": {
+    "Title": "On-Screen Keyboard",
+    "Clear": "Clear",
+    "Space": "Space",
+    "Done": "Done",
+    "Shift": "Shift",
+    "HintInput": "Input",
+    "HintErase": "Erase",
+    "HintSpace": "Space",
+    "HintLayout": "Layout",
+    "HintDone": "Done",
+    "HintClose": "Close"
   }
 }
