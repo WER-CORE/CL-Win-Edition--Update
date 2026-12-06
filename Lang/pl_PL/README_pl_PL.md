@@ -2,109 +2,109 @@
 
 # Clegendary Launcher
 
-**Український лаунчер для Minecraft: Java Edition**
+**Ukraiński program uruchamiający Minecraft: Java Edition**
 
-[![Останній реліз](https://img.shields.io/github/v/release/WER-CORE/CL-Win-Edition--Update?label=Реліз&style=flat-square)](https://github.com/WER-CORE/CL-Win-Edition--Update/releases/latest)
-[![Завантаження](https://img.shields.io/github/downloads/WER-CORE/CL-Win-Edition--Update/total?label=Завантаження&style=flat-square)](https://github.com/WER-CORE/CL-Win-Edition--Update/releases)
-[![Український проєкт](https://img.shields.io/badge/Зроблено_в-Україні-0057b7?style=flat-square)](https://github.com/WER-CORE/CL-OpenSource)
+[![Najnowsze wydanie](https://img.shields.io/github/v/release/WER-CORE/CL-Win-Edition--Update?label=Wydanie&style=flat-square)](https://github.com/WER-CORE/CL-Win-Edition--Update/releases/latest)
+[![Pobrania](https://img.shields.io/github/downloads/WER-CORE/CL-Win-Edition--Update/total?label=Pobrania&style=flat-square)](https://github.com/WER-CORE/CL-Win-Edition--Update/releases)
+[![Ukraiński projekt](https://img.shields.io/badge/Powsta%C5%82o_w-Ukrainie-0057b7?style=flat-square)](https://github.com/WER-CORE/CL-OpenSource)
 
-[**Офіційний сайт**](https://cl-launcher.app/) · [**Документація**](https://wiki.cl-launcher.app/) · [**Завантажити**](https://github.com/WER-CORE/CL-Win-Edition--Update/releases/latest) · [Вихідний код](https://github.com/WER-CORE/CL-OpenSource) · [Повідомити про проблему](https://github.com/WER-CORE/CL-OpenSource/issues) · [Discord](https://discord.gg/RhyZjACs2U)
+[**Oficjalna strona**](https://cl-launcher.app/) · [**Dokumentacja**](https://wiki.cl-launcher.app/) · [**Pobierz**](https://github.com/WER-CORE/CL-Win-Edition--Update/releases/latest) · [Kod źródłowy](https://github.com/WER-CORE/CL-OpenSource) · [Zgłoś problem](https://github.com/WER-CORE/CL-OpenSource/issues) · [Discord](https://discord.gg/RhyZjACs2U)
 
-**Мови README:** [Українська](README.md) · [English](README_Translate/README_en_US.md)  
-Переклади іншими мовами: [долучитися на Crowdin](https://uk.crowdin.com/project/clegendary-launcher)
+**Języki README:** [Українська](README.md) · [English](README_Translate/README_en_US.md)  
+Tłumaczenia na inne języki: [dołącz do projektu w Crowdin](https://uk.crowdin.com/project/clegendary-launcher)
 
 </div>
 
 ---
 
 > [!NOTE]
-> Це репозиторій **релізів та оновлень** Clegendary Launcher. Вихідний код і матеріали для розробників розміщено в [CL-OpenSource](https://github.com/WER-CORE/CL-OpenSource).
+> To repozytorium zawiera **wydania i aktualizacje** programu CLegendary Launcher. Kod źródłowy i materiały dla deweloperów znajdziesz w repozytorium [CL-OpenSource](https://github.com/WER-CORE/CL-OpenSource).
 
-## Про лаунчер
+## O programie
 
-**Clegendary Launcher (CL)** — відкритий український лаунчер для Minecraft: Java Edition. Він об'єднує запуск гри, керування версіями та модифікаціями в одному інтерфейсі.
+**CLegendary Launcher (CL)** to ukraiński program uruchamiający Minecraft: Java Edition o otwartym kodzie źródłowym. Pozwala uruchamiać grę i zarządzać jej wersjami oraz modami w jednym interfejsie.
 
-Ми розвиваємо українське програмне забезпечення та прагнемо зробити його зручним для щоденного використання.
+Rozwijamy ukraińskie oprogramowanie i staramy się, aby było wygodne w codziennym użyciu.
 
-## Можливості
+## Funkcje
 
-- **Версії Minecraft.** Встановлення та запуск підтримуваних версій гри.
-- **Історичні версії.** Pre-Classic, Classic, Indev, Infdev, Alpha та Beta завдяки інтеграції з [BetaCraft](https://betacraft.uk/). Сумісність окремих збірок залежить від ОС і середовища Java.
-- **Моди та контент.** Пошук і встановлення контенту з [Modrinth](https://modrinth.com/) та [CurseForge](https://www.curseforge.com/minecraft).
-- **Завантажувачі модів.** Підтримка кількох екосистем, зокрема Forge, Fabric, Quilt і NeoForge; доступність конкретного завантажувача залежить від версії гри.
-- **Авторизація.** Вхід через підтримувані способи авторизації, зокрема Microsoft Account і LittleSkin.
-- **Налаштування.** Параметри запуску, оформлення та керування встановленими версіями.
+- **Wersje Minecrafta.** Instalowanie i uruchamianie obsługiwanych wersji gry.
+- **Historyczne wersje.** Pre-Classic, Classic, Indev, Infdev, Alpha i Beta dzięki integracji z [BetaCraft](https://betacraft.uk/). Zgodność poszczególnych wersji zależy od systemu operacyjnego i środowiska Java.
+- **Mody i dodatki.** Wyszukiwanie i instalowanie dodatków z serwisów [Modrinth](https://modrinth.com/) i [CurseForge](https://www.curseforge.com/minecraft).
+- **Loadery modów.** Obsługa kilku ekosystemów, w tym Forge, Fabric, Quilt i NeoForge. Dostępność poszczególnych loaderów zależy od wersji gry.
+- **Logowanie.** Obsługa różnych sposobów logowania, w tym za pomocą konta Microsoft i LittleSkin.
+- **Ustawienia.** Opcje uruchamiania i wyglądu oraz zarządzanie zainstalowanymi wersjami.
 
-## Інтерфейс
+## Interfejs
 
 <div align="center">
 <img width="750" alt="Інтерфейс Clegendary Launcher — скриншот 1" src="https://github.com/user-attachments/assets/4f4696dd-031d-4d5f-b564-2b5225a62ace" />
 <img width="750" alt="Інтерфейс Clegendary Launcher — скриншот 2" src="https://github.com/user-attachments/assets/6d77eea0-c810-4a59-a42f-980b633d2ff1" />
 </div>
 
-## Завантаження та встановлення
+## Pobieranie i instalacja
 
-1. Відкрийте [офіційний сайт](https://cl-launcher.app/) або сторінку [останнього релізу](https://github.com/WER-CORE/CL-Win-Edition--Update/releases/latest).
-2. Перегляньте опис випуску та список доступних файлів.
-3. Завантажте збірку для своєї операційної системи (усі офіційні збірки є self-contained — окремо встановлювати .NET Runtime не потрібно).
-4. Встановіть або розпакуйте лаунчер відповідно до інструкцій у релізі.
+1. Otwórz [oficjalną stronę](https://cl-launcher.app/) lub stronę [najnowszego wydania](https://github.com/WER-CORE/CL-Win-Edition--Update/releases/latest).
+2. Zapoznaj się z opisem wydania i listą dostępnych plików.
+3. Pobierz pakiet dla swojego systemu operacyjnego. Wszystkie oficjalne pakiety zawierają środowisko .NET Runtime, więc nie trzeba go instalować osobno.
+4. Zainstaluj lub rozpakuj program zgodnie z instrukcjami dołączonymi do wydania.
 
-### Linux (Flatpak-репозиторій)
+### Linux (repozytorium Flatpak)
 
-Рекомендований спосіб встановлення на Linux (`x64`) — через власний GPG-підписаний Flatpak-репозиторій CL:
+Zalecany sposób instalacji w systemie Linux (`x64`) to skorzystanie z repozytorium Flatpak projektu CL podpisanego kluczem GPG:
 
 ```bash
 flatpak install --user -y https://wer-core.github.io/CL-OpenSource/cl.flatpakref
 ```
 
-Оновлення через підключений репозиторій доступні командою `flatpak update io.github.wer_core.cl-opensource` (автоматичне встановлення оновлень залежить від налаштувань вашої системи та центру застосунків).
+Aktualizacje z dodanego repozytorium można zainstalować poleceniem `flatpak update io.github.wer_core.cl-opensource`. Automatyczne aktualizowanie zależy od ustawień systemu i centrum oprogramowania.
 
-Як альтернативу на сторінці релізів також можна завантажити **AppImage** (`x64` / `arm64`) або офлайн-пакет **`CLegendaryLauncher-x64.flatpak`** для ручного встановлення.
+Ze strony wydań możesz też pobrać obraz **AppImage** (`x64` / `arm64`) lub pakiet offline **`CLegendaryLauncher-x64.flatpak`** do ręcznej instalacji.
 
 > [!IMPORTANT]
-> **Безпека завантаження**
+> **Bezpieczne pobieranie**
 >
-> Завантажуйте Clegendary Launcher лише з офіційних джерел:
+> Pobieraj Clegendary Launcher wyłącznie z oficjalnych źródeł:
 >
-> - [Офіційний сайт Clegendary Launcher](https://cl-launcher.app/)
+> - [Oficjalna strona Clegendary Launcher](https://cl-launcher.app/)
 > - [GitHub Releases](https://github.com/WER-CORE/CL-Win-Edition--Update/releases/latest)
 >
-> Оскільки лаунчер наразі не має цифрового підпису, Windows SmartScreen може показувати попередження про невідомого видавця.
+> Program nie ma obecnie podpisu cyfrowego, dlatego Windows SmartScreen może wyświetlić ostrzeżenie o nieznanym wydawcy.
 >
-> Перед запуском переконайтеся, що файл завантажено з одного з офіційних джерел. Якщо маєте сумніви щодо його походження, не запускайте файл.
+> Przed uruchomieniem upewnij się, że plik pochodzi z jednego z oficjalnych źródeł. Jeśli masz wątpliwości co do jego pochodzenia, nie uruchamiaj pliku.
 
-## Сумісність
+## Zgodność
 
-| Wersja          | Windows | Linux | macOS | Статус                            |
-| --------------- | :-----: | :---: | :---: | --------------------------------- |
-| **CL Avalonia** |    ✓    |   ✓   |   ✓   | Актуальна кросплатформена версія  |
-| **CL WPF**      |    ✓    |   —   |   —   | Історична версія лише для Windows |
+| Wersja          | Windows | Linux | macOS | Status                                       |
+| --------------- | :-----: | :---: | :---: | -------------------------------------------- |
+| **CL Avalonia** |    ✓    |   ✓   |   ✓   | Aktualna wersja wieloplatformowa             |
+| **CL WPF**      |    ✓    |   —   |   —   | Starsza wersja wyłącznie dla systemu Windows |
 
-Доступність окремих функцій може відрізнятися між платформами. Підтримка конкретної операційної системи не гарантує сумісності з усіма версіями Minecraft.
+Dostępność poszczególnych funkcji może się różnić w zależności od platformy. Obsługa danego systemu operacyjnego nie gwarantuje zgodności ze wszystkimi wersjami Minecrafta.
 
-## Допомога та зворотний зв'язок
+## Pomoc i opinie
 
-Знайшли помилку або маєте пропозицію? Створіть [issue у відкритому репозиторії](https://github.com/WER-CORE/CL-OpenSource/issues) або зверніться до [Discord-спільноти](https://discord.gg/RhyZjACs2U). Для повідомлення про помилку бажано додати версію CL, операційну систему та кроки відтворення.
-Хочете допомогти з локалізацією? Перейдіть на [Crowdin](https://uk.crowdin.com/project/clegendary-launcher).
+Masz propozycję lub udało Ci się znaleźć błąd? [Utwórz zgłoszenie w publicznym repozytorium](https://github.com/WER-CORE/CL-OpenSource/issues) lub skontaktuj się ze [społecznością na Discordzie](https://discord.gg/RhyZjACs2U). W zgłoszeniu błędu podaj wersję CL, system operacyjny i kroki potrzebne do odtworzenia problemu.
+Chcesz pomóc w tłumaczeniu? Przejdź na stronę projektu w serwisie [Crowdin](https://uk.crowdin.com/project/clegendary-launcher).
 
-## Подяки та ліцензії
+## Podziękowania i licencje
 
-Дякуємо авторам бібліотек, сервісів та інструментів, на яких базується Clegendary Launcher, зокрема командам **Modrinth**, **CurseForge**, розробникам підтримуваних завантажувачів модів, а також авторам використаних UI-компонентів та іконок.
+Dziękujemy autorom bibliotek, usług i narzędzi, na których opiera się Clegendary Launcher. Szczególnie dziękujemy zespołom **Modrinth** i **CurseForge**, twórcom obsługiwanych loaderów modów oraz autorom użytych elementów interfejsu i ikon.
 
-Окрема подяка **[BetaCraft](https://betacraft.uk/)** ([GitHub](https://github.com/betacraftuk)) за збереження історичних версій Minecraft, архів метаданих та інструменти сумісності. Інтеграція з BetaCraft зробила можливою підтримку історичних версій у CL. Clegendary Launcher — незалежний проєкт, не афілійований із BetaCraft.
+Szczególne podziękowania dla **[BetaCraft](https://betacraft.uk/)** ([GitHub](https://github.com/betacraftuk)) za zachowanie historycznych wersji Minecrafta, archiwum metadanych i narzędzia zapewniające zgodność. Integracja z BetaCraft umożliwiła obsługę historycznych wersji w CL. Clegendary Launcher jest niezależnym projektem bez formalnych powiązań z BetaCraft.
 
-Відомості про сторонні компоненти та їхні ліцензії дивіться у [вихідному коді](https://github.com/WER-CORE/CL-OpenSource) й супровідних файлах проєкту.
+Informacje o komponentach innych firm i ich licencjach znajdziesz w [kodzie źródłowym](https://github.com/WER-CORE/CL-OpenSource) i plikach towarzyszących projektu.
 
-## Правова інформація
+## Informacje prawne
 
-Clegendary Launcher не є офіційним продуктом Mojang Studios або Microsoft і не пов'язаний із ними. Minecraft та пов'язані торговельні марки належать їхнім правовласникам.
+Clegendary Launcher nie jest oficjalnym produktem Mojang Studios ani Microsoftu i nie jest z nimi powiązany. Minecraft i powiązane znaki towarowe należą do ich właścicieli.
 
 ---
 
 <div align="center">
 
-**Свій до свого по своє. 🇺🇦**
+**Wspierajmy to, co nasze. 🇺🇦**
 
-Якщо CL став вам у пригоді, підтримайте проєкт зіркою на [GitHub](https://github.com/WER-CORE/CL-OpenSource).
+Jeśli CL Ci się przydał, wesprzyj projekt gwiazdką na [GitHubie](https://github.com/WER-CORE/CL-OpenSource).
 
 </div>
