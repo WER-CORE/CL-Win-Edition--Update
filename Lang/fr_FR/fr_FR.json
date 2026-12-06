@@ -1047,5 +1047,18 @@
   },
   "ImportThemeSuccessDesc": {
     "CustomXamlSaveError": "Не вдалося зберегти файл теми:\n{0}"
+  },
+  "GamepadKeyboard": {
+    "Title": "Екранна клавіатура",
+    "Clear": "Очистити",
+    "Space": "Пробіл",
+    "Done": "Готово",
+    "Shift": "Shift",
+    "HintInput": "Ввести",
+    "HintErase": "Стерти",
+    "HintSpace": "Пробіл",
+    "HintLayout": "Розкладка",
+    "HintDone": "Готово",
+    "HintClose": "Закрити"
   }
 }
