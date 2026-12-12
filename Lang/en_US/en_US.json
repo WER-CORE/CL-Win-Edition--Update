@@ -267,7 +267,8 @@
     "ImportWpfCorruptedJson": "Corrupted JSON files detected: {0}. Import is blocked for data safety.",
     "ImportWpfConflictsWarning": "Warning! The current Data folder already contains files: {0}.",
     "ImportWpfFailedRestore": "An error occurred during import. Previous data has been restored.",
-    "ImportLegacyLaterHint": "You can import old data later under Files & Backups → Import Data."
+    "ImportLegacyLaterHint": "You can import old data later under Files & Backups → Import Data.",
+    "GamepadWaylandHint": "On Linux with Wayland, launching the game with gamepad emulation enabled may trigger a one-time \"Screen Sharing / Remote Desktop\" prompt — this is the standard xdg-desktop-portal permission request for virtual keyboard and mouse input."
   },
   "Mods": {
     "SourceTitle": "Source",
@@ -1123,5 +1124,50 @@
     "EmulationHintTitle": "Gamepad controls in Minecraft",
     "EmulationHintBody": "{0} — jump, {1} — inventory, {2}/{3} — action, {4} — pause",
     "EmulationHintDontShow": "Don't show again"
+  },
+  "FilePicker": {
+    "TitleOpenFile": "Select File",
+    "TitleOpenFolder": "Select Folder",
+    "TitleSaveFile": "Save File",
+    "Places": "Quick Access",
+    "PlaceHome": "Home",
+    "PlaceDesktop": "Desktop",
+    "PlaceDownloads": "Downloads",
+    "PlaceLauncher": ".ClMinecraft",
+    "Up": "Up",
+    "FileName": "File name:",
+    "Select": "Select",
+    "SelectFolder": "Select Folder",
+    "Save": "Save",
+    "Cancel": "Cancel",
+    "SystemDialog": "System Dialog",
+    "EmptyFolder": "Folder is empty",
+    "SearchPlaceholder": "Search by name...",
+    "ClearSearch": "Clear filter"
+  },
+  "FileExplorer": {
+    "Title": "File Explorer",
+    "StartFolder": "Start Folder",
+    "Actions": "Actions",
+    "NewFolder": "New Folder",
+    "Rename": "Rename",
+    "Copy": "Copy",
+    "Paste": "Paste",
+    "Delete": "Delete",
+    "ConfirmDeleteTitle": "Confirm Deletion",
+    "ConfirmDeleteMessage": "Permanently delete \"{0}\"?",
+    "PreviewUnsupported": "Preview is supported only for .log, .txt, .json, .toml, .properties files.",
+    "PreviewTooLarge": "File is too large to preview (> 256 KB).",
+    "ClipboardCopied": "Copied: {0}",
+    "OpenInOs": "Open in OS",
+    "Close": "Close",
+    "NamePromptNewFolder": "New folder name:",
+    "NamePromptRename": "New name:",
+    "Confirm": "Confirm",
+    "HintOpen": "Open",
+    "HintUp": "Up",
+    "HintActions": "Actions",
+    "HintSearch": "Search",
+    "HintSwitchPane": "Pane"
   }
 }
