@@ -1120,10 +1120,7 @@
     "McPause": "Pause (Esc)",
     "McPlayerList": "Player list (Tab)",
     "McCamera": "Toggle camera (F5)",
-    "McArrows": "Arrow keys",
-    "EmulationHintTitle": "Gamepad controls in Minecraft",
-    "EmulationHintBody": "{0} — jump, {1} — inventory, {2}/{3} — action, {4} — pause",
-    "EmulationHintDontShow": "Don't show again"
+    "McArrows": "Arrow keys"
   },
   "FilePicker": {
     "TitleOpenFile": "Select File",
