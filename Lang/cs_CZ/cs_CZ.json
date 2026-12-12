@@ -1120,10 +1120,7 @@
     "McPause": "Пауза (Esc)",
     "McPlayerList": "Список гравців (Tab)",
     "McCamera": "Зміна камери (F5)",
-    "McArrows": "Стрілки клавіатури",
-    "EmulationHintTitle": "Керування геймпадом у Minecraft",
-    "EmulationHintBody": "{0} — стрибок, {1} — інвентар, {2}/{3} — дія, {4} — пауза",
-    "EmulationHintDontShow": "Більше не показувати"
+    "McArrows": "Стрілки клавіатури"
   },
   "FilePicker": {
     "TitleOpenFile": "Вибір файлу",
