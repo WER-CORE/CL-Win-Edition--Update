@@ -267,7 +267,8 @@
     "ImportWpfCorruptedJson": "Виявлено пошкоджені файли JSON: {0}. Імпорт заблоковано для безпеки даних.",
     "ImportWpfConflictsWarning": "Увага! У поточній папці Data вже є файли: {0}.",
     "ImportWpfFailedRestore": "Під час імпорту сталася помилка. Попередні дані відновлено.",
-    "ImportLegacyLaterHint": "Ви можете імпортувати старі дані пізніше у розділі Файли та бекапи → Імпорт Data."
+    "ImportLegacyLaterHint": "Ви можете імпортувати старі дані пізніше у розділі Файли та бекапи → Імпорт Data.",
+    "GamepadWaylandHint": "На Linux із Wayland при запуску гри з емуляцією геймпада система може один раз показати вікно «Оприлюднення / Віддалене керування» — це стандартний запит xdg-desktop-portal для передачі віртуального вводу клавіатури та миші у гру."
   },
   "Mods": {
     "SourceTitle": "Джерело",
@@ -1123,5 +1124,50 @@
     "EmulationHintTitle": "Керування геймпадом у Minecraft",
     "EmulationHintBody": "{0} — стрибок, {1} — інвентар, {2}/{3} — дія, {4} — пауза",
     "EmulationHintDontShow": "Більше не показувати"
+  },
+  "FilePicker": {
+    "TitleOpenFile": "Вибір файлу",
+    "TitleOpenFolder": "Вибір папки",
+    "TitleSaveFile": "Збереження файлу",
+    "Places": "Швидкий доступ",
+    "PlaceHome": "Домашня папка",
+    "PlaceDesktop": "Робочий стіл",
+    "PlaceDownloads": "Завантаження",
+    "PlaceLauncher": ".ClMinecraft",
+    "Up": "Вгору",
+    "FileName": "Ім'я файлу:",
+    "Select": "Вибрати",
+    "SelectFolder": "Вибрати папку",
+    "Save": "Зберегти",
+    "Cancel": "Скасувати",
+    "SystemDialog": "Системний діалог",
+    "EmptyFolder": "Папка порожня",
+    "SearchPlaceholder": "Пошук за назвою...",
+    "ClearSearch": "Очистити фільтр"
+  },
+  "FileExplorer": {
+    "Title": "Провідник файлів",
+    "StartFolder": "Стартова папка",
+    "Actions": "Дії",
+    "NewFolder": "Нова папка",
+    "Rename": "Перейменувати",
+    "Copy": "Копіювати",
+    "Paste": "Вставити",
+    "Delete": "Видалити",
+    "ConfirmDeleteTitle": "Підтвердження видалення",
+    "ConfirmDeleteMessage": "Видалити «{0}» назавжди?",
+    "PreviewUnsupported": "Попередній перегляд підтримується лише для .log, .txt, .json, .toml, .properties.",
+    "PreviewTooLarge": "Файл завеликий для попереднього перегляду (> 256 КБ).",
+    "ClipboardCopied": "Скопійовано: {0}",
+    "OpenInOs": "Відкрити в ОС",
+    "Close": "Закрити",
+    "NamePromptNewFolder": "Назва нової папки:",
+    "NamePromptRename": "Нове ім'я:",
+    "Confirm": "Підтвердити",
+    "HintOpen": "Відкрити",
+    "HintUp": "Вгору",
+    "HintActions": "Дії",
+    "HintSearch": "Пошук",
+    "HintSwitchPane": "Панель"
   }
 }
